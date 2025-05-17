@@ -1,0 +1,16 @@
+[project]
+name = "mini"
+version = "0.1.0"
+description = "Minimalist Agentic AI framework"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+extensions = [
+    "openai>=1.79.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
